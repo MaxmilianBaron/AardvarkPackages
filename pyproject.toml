@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aardvark-packages"
+version = "1.0.0"
+description = "Verify ZIP installers and update payloads against JSON manifests."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/MaxmilianBaron/AardvarkPackages"
+
+[project.scripts]
+aardvark-packages = "aardvark_packages:main"
+
+[tool.setuptools]
+py-modules = ["aardvark_packages"]
